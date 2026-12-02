@@ -256,5 +256,64 @@
       "es": "Replace these steps with your country's own."
     }
   ],
-  "example": null
+  "example": null,
+  "uiLanguages": [
+    "en"
+  ],
+  "languageChoices": [
+    {
+      "id": "en",
+      "label": {
+        "en": "English",
+        "fr": "English",
+        "ht": "English",
+        "es": "English"
+      }
+    },
+    {
+      "id": "jam",
+      "label": {
+        "en": "Jamaican Patois",
+        "fr": "Jamaican Patois",
+        "ht": "Jamaican Patois",
+        "es": "Jamaican Patois"
+      }
+    },
+    {
+      "id": "es",
+      "label": {
+        "en": "Spanish",
+        "fr": "Spanish",
+        "ht": "Spanish",
+        "es": "Spanish"
+      }
+    },
+    {
+      "id": "fr",
+      "label": {
+        "en": "French",
+        "fr": "French",
+        "ht": "French",
+        "es": "French"
+      }
+    },
+    {
+      "id": "ht",
+      "label": {
+        "en": "Haitian Kreyòl",
+        "fr": "Haitian Kreyòl",
+        "ht": "Haitian Kreyòl",
+        "es": "Haitian Kreyòl"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "en": "Other",
+        "fr": "Other",
+        "ht": "Other",
+        "es": "Other"
+      }
+    }
+  ]
 }

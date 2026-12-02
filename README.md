@@ -6,7 +6,7 @@ A phone-first helper that walks a small business owner through a disaster-recove
 
 ## Design rules
 - **Rules as settings, not code.** Each country is one JSON rules pack in `packs/`. The app only reads the pack.
-- **Many languages from day one.** English, French, Kreyòl and Spanish.
+- **Many languages from day one.** The interface runs in English for now; French, Kreyòl and Spanish are built in and switched on per country with `uiLanguages` in the pack. Every applicant is asked which language they prefer, and it is recorded in their file.
 - **Phone-first.** A single page of about 81 KB, with no web fonts or images. It works without signal once loaded, and answers stay on the phone.
 - **Open data formats.** Applications are exported and imported as `caribbean-msme-application/0.2` JSON.
 - **Open source.** MIT licence.
@@ -35,7 +35,7 @@ Checked 2 December 2026. It covers:
 - PSOJ/JMEA/JCC Private Sector MSME Resilience Grant.
 - DBJ/JBDC GEMINI.
 
-Sources are listed inside the pack. Programmes change, so confirm with the lender or the programme before relying on any figure.
+Loans use standard terms (`standardTerms` in the pack): 8% a year over 6 years, until DBJ publishes terms for each M5 track. Sources are listed inside the pack. Programmes change, so confirm with the lender or the programme before relying on any figure.
 
 ## Not financial advice
 The app estimates eligibility from published rules. The lender or grant programme makes the final decision.

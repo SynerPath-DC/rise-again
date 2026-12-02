@@ -471,7 +471,7 @@
       "provider": "Development Bank of Jamaica, through your bank or microfinance lender",
       "max": 50000000,
       "rate": 8,
-      "maxYears": 10,
+      "maxYears": 6,
       "summary": {
         "en": "Working capital to reopen: stock, wages and bills. DBJ backs up to 80–90% of the collateral so the bank can say yes.",
         "fr": "Fonds de roulement pour rouvrir : stock, salaires, factures. La DBJ garantit 80–90 % des sûretés.",
@@ -550,7 +550,8 @@
           "title": "JN Bank: M5 terms",
           "url": "https://www.jnbank.com/jn-among-afis-partnering-with-the-dbj-to-hasten-msme-recovery-from-melissa/"
         }
-      ]
+      ],
+      "termsBasis": "standardTerms"
     },
     {
       "id": "m5rebuild",
@@ -559,7 +560,7 @@
       "provider": "Development Bank of Jamaica, through your bank or microfinance lender",
       "max": 50000000,
       "rate": 8,
-      "maxYears": 10,
+      "maxYears": 6,
       "summary": {
         "en": "Longer loan to repair your building or replace equipment like ovens, with DBJ collateral support.",
         "fr": "Prêt long pour réparer ou remplacer l'équipement, avec garantie DBJ.",
@@ -653,7 +654,8 @@
           "title": "JN Bank: M5 terms",
           "url": "https://www.jnbank.com/jn-among-afis-partnering-with-the-dbj-to-hasten-msme-recovery-from-melissa/"
         }
-      ]
+      ],
+      "termsBasis": "standardTerms"
     },
     {
       "id": "m5refi",
@@ -662,7 +664,7 @@
       "provider": "Development Bank of Jamaica, through your current lender",
       "max": 50000000,
       "rate": 8,
-      "maxYears": 10,
+      "maxYears": 6,
       "summary": {
         "en": "Restructure an existing loan so payments fit your recovery.",
         "fr": "Restructurer un prêt existant pour alléger les paiements.",
@@ -717,7 +719,8 @@
           "title": "OPM: M5 launch",
           "url": "https://opm.gov.jm/dbj-launches-j10-billion-m5-business-recovery-programme-to-support-enterprises-affected-by-hurricane-melissa/"
         }
-      ]
+      ],
+      "termsBasis": "standardTerms"
     },
     {
       "id": "tools",
@@ -992,6 +995,7 @@
     }
   ],
   "example": {
+    "prefLang": "en",
     "hurricane": "yes",
     "parish": "St. Elizabeth",
     "trade": "bakery",
@@ -1035,5 +1039,72 @@
     "monthly": "45000",
     "attest": "yes",
     "plan": "Fix the roof, replace the deck oven, restock flour and sugar, and restart wholesale to three shops in Black River and Santa Cruz within 8 weeks."
+  },
+  "uiLanguages": [
+    "en"
+  ],
+  "languageChoices": [
+    {
+      "id": "en",
+      "label": {
+        "en": "English",
+        "fr": "English",
+        "ht": "English",
+        "es": "English"
+      }
+    },
+    {
+      "id": "jam",
+      "label": {
+        "en": "Jamaican Patois",
+        "fr": "Jamaican Patois",
+        "ht": "Jamaican Patois",
+        "es": "Jamaican Patois"
+      }
+    },
+    {
+      "id": "es",
+      "label": {
+        "en": "Spanish",
+        "fr": "Spanish",
+        "ht": "Spanish",
+        "es": "Spanish"
+      }
+    },
+    {
+      "id": "fr",
+      "label": {
+        "en": "French",
+        "fr": "French",
+        "ht": "French",
+        "es": "French"
+      }
+    },
+    {
+      "id": "ht",
+      "label": {
+        "en": "Haitian Kreyòl",
+        "fr": "Haitian Kreyòl",
+        "ht": "Haitian Kreyòl",
+        "es": "Haitian Kreyòl"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "en": "Other",
+        "fr": "Other",
+        "ht": "Other",
+        "es": "Other"
+      }
+    }
+  ],
+  "standardTerms": {
+    "rate": 8,
+    "years": 6,
+    "basis": "Standard bank lending terms, used until DBJ publishes terms for each M5 track. 8% is the published M5 rate.",
+    "note": {
+      "en": "Standard terms: low interest at 8% a year, paid back over 6 years. Your lender confirms the final terms."
+    }
   }
 }
