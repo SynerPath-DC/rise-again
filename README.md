@@ -17,6 +17,9 @@ Open `index.html` in any browser. There is no build step and no server.
 ## Where it works
 The first question asks where the applicant is located, and lists all 31 Caribbean countries and territories (`region.json`). Jamaica is the prototype, with live programmes. Anywhere else, the applicant can still prepare a full application file, and a banner says that country's programmes are not loaded yet. Once a country has a live pack, its people get full matching automatically.
 
+## Sending the application to a lender
+When at least one loan shows **Looks eligible**, the applicant can submit to the lender. The lender replies at once with a reference number, a decision date and an expected payment date, and every later status change shows on the applicant's phone. The hosted demo plays the lender with a fictional **Demo Development Bank (sandbox)**: open `index.html#lender` for its loan department screen. On this public GitHub copy, submission falls back to email. See [docs/lender-integration.md](docs/lender-integration.md) for the full hand-off a real bank would implement.
+
 ## Add your country
 1. Copy `packs/template.json` and fill in your products, rules, documents, ID formats, regions and lenders.
 2. On the last step of the app, open **Rules in use**, paste your pack and press **Load these rules**.

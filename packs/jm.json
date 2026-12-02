@@ -1107,5 +1107,28 @@
     "note": {
       "en": "Standard terms: low interest at 8% a year, paid back over 6 years. Your lender confirms the final terms."
     }
+  },
+  "submission": {
+    "mode": "demo",
+    "lenderName": "Demo Development Bank (sandbox)",
+    "lenderEmail": "loans@demo-devbank.example",
+    "refPrefix": "DDB-JM",
+    "disclaimer": {
+      "en": "Demonstration only. Demo Development Bank is fictional. It is not the Development Bank of Jamaica or any real lender, applications here are not real, and no money is paid. Anyone who can open this page can see what is submitted, so use the example, not real personal details."
+    },
+    "sla": {
+      "documentsCheckBusinessDays": 1,
+      "missingDocumentsBusinessDays": 3,
+      "decisionBusinessDays": 5,
+      "disbursementBusinessDaysAfterApproval": 7
+    },
+    "slaBasis": "Demo assumptions for a typical partner-lender SME loan desk. Replace with the lender's published service standards.",
+    "holidays": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-02-10",
+      "2027-03-26",
+      "2027-03-29"
+    ]
   }
 }
