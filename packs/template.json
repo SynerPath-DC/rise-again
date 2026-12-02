@@ -1,0 +1,260 @@
+{
+  "schema": "caribbean-recovery-rules/0.2",
+  "id": "template",
+  "country": "XX",
+  "countryName": "Template (your country)",
+  "status": "template",
+  "verified": "",
+  "currency": "$",
+  "languages": [
+    "en",
+    "fr",
+    "ht",
+    "es"
+  ],
+  "event": {
+    "en": "the disaster",
+    "fr": "la catastrophe",
+    "ht": "katastwòf la",
+    "es": "el desastre"
+  },
+  "taxId": {
+    "name": "Tax ID",
+    "pattern": "^\\d{6,12}$",
+    "placeholder": "123456789"
+  },
+  "socialId": {
+    "name": "Social security no.",
+    "required": false
+  },
+  "phone": {
+    "pattern": "^\\d{7,12}$",
+    "placeholder": "555 0123"
+  },
+  "regionLabel": {
+    "en": "Region",
+    "fr": "Région",
+    "ht": "Rejyon",
+    "es": "Región"
+  },
+  "regions": [
+    "Region 1",
+    "Region 2",
+    "Region 3"
+  ],
+  "idTypes": [
+    {
+      "id": "voter",
+      "label": {
+        "en": "Voter's ID",
+        "fr": "Carte d'électeur",
+        "ht": "Kat elektè",
+        "es": "Cédula electoral"
+      }
+    },
+    {
+      "id": "dl",
+      "label": {
+        "en": "Driver's licence",
+        "fr": "Permis de conduire",
+        "ht": "Lisans kondui",
+        "es": "Licencia de conducir"
+      }
+    },
+    {
+      "id": "passport",
+      "label": {
+        "en": "Passport",
+        "fr": "Passeport",
+        "ht": "Paspò",
+        "es": "Pasaporte"
+      }
+    }
+  ],
+  "registrations": [
+    {
+      "id": "none",
+      "label": {
+        "en": "Not registered",
+        "fr": "Non enregistrée",
+        "ht": "Pa anrejistre",
+        "es": "No registrado"
+      }
+    },
+    {
+      "id": "registered",
+      "label": {
+        "en": "Registered business",
+        "fr": "Entreprise enregistrée",
+        "ht": "Biznis anrejistre",
+        "es": "Negocio registrado"
+      }
+    }
+  ],
+  "associations": [
+    {
+      "id": "none",
+      "label": {
+        "en": "None",
+        "fr": "Aucune",
+        "ht": "Okenn",
+        "es": "Ninguna"
+      }
+    },
+    {
+      "id": "assoc",
+      "label": {
+        "en": "Business association",
+        "fr": "Business association",
+        "ht": "Business association",
+        "es": "Business association"
+      }
+    }
+  ],
+  "lenders": [
+    {
+      "id": "none",
+      "label": {
+        "en": "No bank yet",
+        "fr": "Pas de banque",
+        "ht": "Pa gen bank",
+        "es": "Sin banco"
+      }
+    },
+    {
+      "id": "Partner bank A",
+      "label": {
+        "en": "Partner bank A",
+        "fr": "Partner bank A",
+        "ht": "Partner bank A",
+        "es": "Partner bank A"
+      }
+    },
+    {
+      "id": "mfi",
+      "label": {
+        "en": "Microfinance lender",
+        "fr": "Microfinance",
+        "ht": "Mikwofinans",
+        "es": "Microfinanciera"
+      }
+    }
+  ],
+  "thresholds": {
+    "smallMaxWorkers": 20,
+    "smallMaxSales": 10000000,
+    "planMinChars": 40
+  },
+  "messages": {
+    "r_hurr": {
+      "en": "Only for businesses hit by the disaster.",
+      "fr": "Only for businesses hit by the disaster.",
+      "ht": "Only for businesses hit by the disaster.",
+      "es": "Only for businesses hit by the disaster."
+    },
+    "r_adult": {
+      "en": "Applicant must be 18 or older.",
+      "fr": "Il faut avoir 18 ans ou plus.",
+      "ht": "Ou dwe gen 18 an oswa plis.",
+      "es": "Debes tener 18 años o más."
+    },
+    "r_trn": {
+      "en": "A valid tax ID is required.",
+      "fr": "A valid tax ID is required.",
+      "ht": "A valid tax ID is required.",
+      "es": "A valid tax ID is required."
+    },
+    "r_bank": {
+      "en": "Choose a partner bank or microfinance lender to apply through.",
+      "fr": "Choisissez une banque ou un organisme de microfinance partenaire.",
+      "ht": "Chwazi yon bank oswa mikwofinans patnè.",
+      "es": "Elige un banco o microfinanciera socio."
+    }
+  },
+  "documents": {
+    "trnCard": {
+      "en": "Tax ID card",
+      "fr": "Tax ID card",
+      "ht": "Tax ID card",
+      "es": "Tax ID card"
+    },
+    "govId": {
+      "en": "Valid government photo ID",
+      "fr": "Pièce d'identité valide",
+      "ht": "Kat idantite valab",
+      "es": "Identificación vigente"
+    },
+    "bizReg": {
+      "en": "Business registration or licence",
+      "fr": "Enregistrement ou licence",
+      "ht": "Anrejistreman oswa lisans",
+      "es": "Registro o licencia del negocio"
+    }
+  },
+  "products": [
+    {
+      "id": "example-loan",
+      "kind": "loan",
+      "name": "Example recovery loan",
+      "provider": "Your development bank, through partner lenders",
+      "max": 1000000,
+      "rate": 8,
+      "maxYears": 5,
+      "summary": {
+        "en": "Example only. Replace with a real product before use.",
+        "fr": "Example only. Replace with a real product before use.",
+        "ht": "Example only. Replace with a real product before use.",
+        "es": "Example only. Replace with a real product before use."
+      },
+      "howToApply": {
+        "en": "Replace with real instructions.",
+        "fr": "Replace with real instructions.",
+        "ht": "Replace with real instructions.",
+        "es": "Replace with real instructions."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "age",
+          "op": "gte",
+          "v": 18,
+          "m": "r_adult",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "bankOk",
+          "op": "true",
+          "m": "r_bank",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "bizReg"
+      ],
+      "sources": []
+    }
+  ],
+  "nextSteps": [
+    {
+      "en": "Replace these steps with your country's own.",
+      "fr": "Replace these steps with your country's own.",
+      "ht": "Replace these steps with your country's own.",
+      "es": "Replace these steps with your country's own."
+    }
+  ],
+  "example": null
+}

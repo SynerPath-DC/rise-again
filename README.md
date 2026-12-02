@@ -1,0 +1,41 @@
+# Rise Again
+
+A phone-first helper that walks a small business owner through a disaster-recovery loan and grant application: identity checks (KYC), business details, losses and needs. It then checks them against the recovery programmes available in their country.
+
+**Build it for St. Elizabeth. Design it for the whole Caribbean.**
+
+## Design rules
+- **Rules as settings, not code.** Each country is one JSON rules pack in `packs/`. The app only reads the pack.
+- **Many languages from day one.** English, French, Kreyòl and Spanish.
+- **Phone-first.** A single page of about 81 KB, with no web fonts or images. It works without signal once loaded, and answers stay on the phone.
+- **Open data formats.** Applications are exported and imported as `caribbean-msme-application/0.2` JSON.
+- **Open source.** MIT licence.
+
+## Run it
+Open `index.html` in any browser. There is no build step and no server.
+
+## Add your country
+1. Copy `packs/template.json` and fill in your products, rules, documents, ID formats, regions and lenders.
+2. On the last step of the app, open **Rules in use**, paste your pack and press **Load these rules**.
+3. To ship it, replace the JSON inside `<script id="pack-template">` in `index.html`, or add another `<script type="application/json">` pack.
+
+### Rule format
+`{ "f": fact, "op": "eq|gte|lte|true|has", "v": value, "m": messageKey, "sev": "hard|fix" }`
+- A failed `hard` rule means **not a match**.
+- A failed `fix` rule means **almost there**, and the app shows how to fix it.
+- Any unanswered rule means **answer more to check**.
+
+Facts available to rules: every answer, plus `age, trnOk, registered, member, assetDamage, toolsLoss, small, planOk, bankOk, affordOk`.
+
+## Jamaica pack
+Checked 2 December 2026. It covers:
+- DBJ M5 Business Recovery Programme: Reboot, Rebuild and Refinance tracks.
+- MIIC Tools of Trade Grant.
+- MIIC FASST-BIZ Grant.
+- PSOJ/JMEA/JCC Private Sector MSME Resilience Grant.
+- DBJ/JBDC GEMINI.
+
+Sources are listed inside the pack. Programmes change, so confirm with the lender or the programme before relying on any figure.
+
+## Not financial advice
+The app estimates eligibility from published rules. The lender or grant programme makes the final decision.

@@ -1,0 +1,1039 @@
+{
+  "schema": "caribbean-recovery-rules/0.2",
+  "id": "jm-melissa",
+  "country": "JM",
+  "countryName": "Jamaica",
+  "status": "live",
+  "verified": "2026-12-02",
+  "currency": "J$",
+  "languages": [
+    "en",
+    "fr",
+    "ht",
+    "es"
+  ],
+  "event": {
+    "en": "Hurricane Melissa",
+    "fr": "l'ouragan Melissa",
+    "ht": "siklòn Melissa",
+    "es": "el huracán Melissa"
+  },
+  "taxId": {
+    "name": "TRN",
+    "pattern": "^\\d{9}$",
+    "placeholder": "123 456 789"
+  },
+  "socialId": {
+    "name": "NIS",
+    "required": false
+  },
+  "phone": {
+    "pattern": "^(876|658)\\d{7}$",
+    "placeholder": "876 555 0123"
+  },
+  "regionLabel": {
+    "en": "Parish",
+    "fr": "Paroisse",
+    "ht": "Pawas",
+    "es": "Parroquia"
+  },
+  "regions": [
+    "Kingston",
+    "St. Andrew",
+    "St. Thomas",
+    "Portland",
+    "St. Mary",
+    "St. Ann",
+    "Trelawny",
+    "St. James",
+    "Hanover",
+    "Westmoreland",
+    "St. Elizabeth",
+    "Manchester",
+    "Clarendon",
+    "St. Catherine"
+  ],
+  "idTypes": [
+    {
+      "id": "voter",
+      "label": {
+        "en": "Voter's ID",
+        "fr": "Carte d'électeur",
+        "ht": "Kat elektè",
+        "es": "Cédula electoral"
+      }
+    },
+    {
+      "id": "dl",
+      "label": {
+        "en": "Driver's licence",
+        "fr": "Permis de conduire",
+        "ht": "Lisans kondui",
+        "es": "Licencia de conducir"
+      }
+    },
+    {
+      "id": "passport",
+      "label": {
+        "en": "Passport",
+        "fr": "Passeport",
+        "ht": "Paspò",
+        "es": "Pasaporte"
+      }
+    }
+  ],
+  "registrations": [
+    {
+      "id": "none",
+      "label": {
+        "en": "Not registered",
+        "fr": "Non enregistrée",
+        "ht": "Pa anrejistre",
+        "es": "No registrado"
+      }
+    },
+    {
+      "id": "cojName",
+      "label": {
+        "en": "Business name (Companies Office)",
+        "fr": "Nom commercial (Companies Office)",
+        "ht": "Non biznis (Companies Office)",
+        "es": "Nombre comercial (Companies Office)"
+      }
+    },
+    {
+      "id": "cojCo",
+      "label": {
+        "en": "Company (Companies Office)",
+        "fr": "Société (Companies Office)",
+        "ht": "Konpayi (Companies Office)",
+        "es": "Empresa (Companies Office)"
+      }
+    },
+    {
+      "id": "muni",
+      "label": {
+        "en": "Municipal corporation licence",
+        "fr": "Licence municipale",
+        "ht": "Lisans minisipal",
+        "es": "Licencia municipal"
+      }
+    },
+    {
+      "id": "tpdco",
+      "label": {
+        "en": "TPDCo",
+        "fr": "TPDCo",
+        "ht": "TPDCo",
+        "es": "TPDCo"
+      }
+    }
+  ],
+  "associations": [
+    {
+      "id": "none",
+      "label": {
+        "en": "None",
+        "fr": "Aucune",
+        "ht": "Okenn",
+        "es": "Ninguna"
+      }
+    },
+    {
+      "id": "sbaj",
+      "label": {
+        "en": "Small Business Association (SBAJ)",
+        "fr": "SBAJ",
+        "ht": "SBAJ",
+        "es": "SBAJ"
+      }
+    },
+    {
+      "id": "msme",
+      "label": {
+        "en": "MSME Alliance",
+        "fr": "MSME Alliance",
+        "ht": "MSME Alliance",
+        "es": "MSME Alliance"
+      }
+    },
+    {
+      "id": "jmea",
+      "label": {
+        "en": "JMEA",
+        "fr": "JMEA",
+        "ht": "JMEA",
+        "es": "JMEA"
+      }
+    },
+    {
+      "id": "psoj",
+      "label": {
+        "en": "PSOJ",
+        "fr": "PSOJ",
+        "ht": "PSOJ",
+        "es": "PSOJ"
+      }
+    },
+    {
+      "id": "jcc",
+      "label": {
+        "en": "Chamber of Commerce",
+        "fr": "Chambre de commerce",
+        "ht": "Chanm Komès",
+        "es": "Cámara de Comercio"
+      }
+    }
+  ],
+  "lenders": [
+    {
+      "id": "none",
+      "label": {
+        "en": "No bank yet",
+        "fr": "Pas de banque",
+        "ht": "Pa gen bank",
+        "es": "Sin banco"
+      }
+    },
+    {
+      "id": "JN Bank",
+      "label": {
+        "en": "JN Bank",
+        "fr": "JN Bank",
+        "ht": "JN Bank",
+        "es": "JN Bank"
+      }
+    },
+    {
+      "id": "JMMB",
+      "label": {
+        "en": "JMMB",
+        "fr": "JMMB",
+        "ht": "JMMB",
+        "es": "JMMB"
+      }
+    },
+    {
+      "id": "Sagicor",
+      "label": {
+        "en": "Sagicor",
+        "fr": "Sagicor",
+        "ht": "Sagicor",
+        "es": "Sagicor"
+      }
+    },
+    {
+      "id": "NCB",
+      "label": {
+        "en": "NCB",
+        "fr": "NCB",
+        "ht": "NCB",
+        "es": "NCB"
+      }
+    },
+    {
+      "id": "Scotiabank",
+      "label": {
+        "en": "Scotiabank",
+        "fr": "Scotiabank",
+        "ht": "Scotiabank",
+        "es": "Scotiabank"
+      }
+    },
+    {
+      "id": "cu",
+      "label": {
+        "en": "Credit union",
+        "fr": "Caisse populaire",
+        "ht": "Kès popilè",
+        "es": "Cooperativa de crédito"
+      }
+    },
+    {
+      "id": "mfi",
+      "label": {
+        "en": "Microfinance lender",
+        "fr": "Microfinance",
+        "ht": "Mikwofinans",
+        "es": "Microfinanciera"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "en": "Other",
+        "fr": "Autre",
+        "ht": "Lòt",
+        "es": "Otro"
+      }
+    }
+  ],
+  "thresholds": {
+    "smallMaxWorkers": 20,
+    "smallMaxSales": 75000000,
+    "planMinChars": 40
+  },
+  "messages": {
+    "r_hurr": {
+      "en": "Only for businesses hit by Hurricane Melissa.",
+      "fr": "Réservé aux entreprises touchées par l'ouragan Melissa.",
+      "ht": "Sèlman pou biznis siklòn Melissa frape.",
+      "es": "Solo para negocios afectados por el huracán Melissa."
+    },
+    "r_adult": {
+      "en": "Applicant must be 18 or older.",
+      "fr": "Il faut avoir 18 ans ou plus.",
+      "ht": "Ou dwe gen 18 an oswa plis.",
+      "es": "Debes tener 18 años o más."
+    },
+    "r_trn": {
+      "en": "A valid TRN is required. Get one free at any Tax Administration Jamaica office.",
+      "fr": "Un TRN valide est requis (gratuit auprès de Tax Administration Jamaica).",
+      "ht": "Ou bezwen yon TRN valab (gratis nan Tax Administration Jamaica).",
+      "es": "Se requiere un TRN válido (gratis en Tax Administration Jamaica)."
+    },
+    "r_restart": {
+      "en": "This track is for restart money. Pick 'Restart' if you need stock or wages.",
+      "fr": "Ce volet finance le redémarrage. Choisissez « Redémarrer ».",
+      "ht": "Pati sa a se pou rekòmanse. Chwazi « Rekòmanse ».",
+      "es": "Esta línea es para reabrir. Elige « Reabrir »."
+    },
+    "r_plan": {
+      "en": "Write a short recovery plan. JBDC can help you for free.",
+      "fr": "Rédigez un court plan de relance. La JBDC aide gratuitement.",
+      "ht": "Ekri yon ti plan. JBDC ka ede ou gratis.",
+      "es": "Escribe un plan breve. JBDC ayuda gratis."
+    },
+    "r_bank": {
+      "en": "Choose a partner bank or microfinance lender to apply through.",
+      "fr": "Choisissez une banque ou un organisme de microfinance partenaire.",
+      "ht": "Chwazi yon bank oswa mikwofinans patnè.",
+      "es": "Elige un banco o microfinanciera socio."
+    },
+    "r_afford": {
+      "en": "Your monthly payment is higher than you can pay. Ask for less or a longer term.",
+      "fr": "La mensualité dépasse ce que vous pouvez payer. Demandez moins ou plus longtemps.",
+      "ht": "Peman an pi wo pase sa ou ka peye. Mande mwens oswa pi lontan.",
+      "es": "La cuota supera lo que puedes pagar. Pide menos o a más plazo."
+    },
+    "r_rebuild": {
+      "en": "This track is for rebuilding. Pick 'Rebuild' if you need repairs or equipment.",
+      "fr": "Ce volet finance la reconstruction. Choisissez « Reconstruire ».",
+      "ht": "Pati sa a se pou rebati. Chwazi « Rebati ».",
+      "es": "Esta línea es para reconstruir. Elige « Reconstruir »."
+    },
+    "r_asset": {
+      "en": "Needs damage to the building or equipment.",
+      "fr": "Il faut des dégâts au bâtiment ou à l'équipement.",
+      "ht": "Fòk bilding oswa ekipman an te domaje.",
+      "es": "Requiere daños al local o al equipo."
+    },
+    "r_photos": {
+      "en": "Take photos of the damage now, before you clean up or repair.",
+      "fr": "Photographiez les dégâts avant de réparer.",
+      "ht": "Pran foto domaj yo anvan ou repare.",
+      "es": "Toma fotos de los daños antes de reparar."
+    },
+    "r_loans": {
+      "en": "Only for people who already have a business loan.",
+      "fr": "Réservé à ceux qui ont déjà un prêt.",
+      "ht": "Sèlman pou moun ki deja gen prè.",
+      "es": "Solo para quien ya tiene un préstamo."
+    },
+    "r_refi": {
+      "en": "Pick 'Ease an existing loan' if your current loan is a burden.",
+      "fr": "Choisissez « Alléger un prêt existant ».",
+      "ht": "Chwazi « Soulaje yon prè ».",
+      "es": "Elige « Aliviar un préstamo »."
+    },
+    "r_self": {
+      "en": "For self-employed people.",
+      "fr": "Pour les travailleurs indépendants.",
+      "ht": "Pou moun ki travay pou tèt yo.",
+      "es": "Para trabajadores por cuenta propia."
+    },
+    "r_tools": {
+      "en": "Needs lost tools, equipment or stock.",
+      "fr": "Il faut avoir perdu outils, équipement ou stock.",
+      "ht": "Fòk ou te pèdi zouti, ekipman oswa stòk.",
+      "es": "Requiere pérdida de herramientas, equipo o inventario."
+    },
+    "r_attest": {
+      "en": "You need a JP, MP or church leader to sign your form.",
+      "fr": "Un JP, député ou pasteur doit signer.",
+      "ht": "Yon JP, depite oswa pastè dwe siyen.",
+      "es": "Un JP, diputado o líder religioso debe firmar."
+    },
+    "r_small": {
+      "en": "For businesses with up to 20 workers and sales up to J$75 million.",
+      "fr": "Jusqu'à 20 travailleurs et 75 millions J$ de ventes.",
+      "ht": "Jiska 20 travayè ak J$75 milyon lavant.",
+      "es": "Hasta 20 trabajadores y J$75 millones en ventas."
+    },
+    "r_reg": {
+      "en": "Register your business name at the Companies Office or get a municipal licence.",
+      "fr": "Enregistrez le nom commercial ou obtenez une licence municipale.",
+      "ht": "Anrejistre non biznis ou oswa pran lisans minisipal.",
+      "es": "Registra el nombre comercial o saca una licencia municipal."
+    },
+    "r_member": {
+      "en": "Join a group like SBAJ or the MSME Alliance to apply.",
+      "fr": "Adhérez à une association comme SBAJ ou MSME Alliance.",
+      "ht": "Antre nan yon asosyasyon tankou SBAJ.",
+      "es": "Únete a una asociación como SBAJ."
+    }
+  },
+  "documents": {
+    "trnCard": {
+      "en": "TRN card or letter",
+      "fr": "Carte ou lettre TRN",
+      "ht": "Kat oswa lèt TRN",
+      "es": "Tarjeta o carta del TRN"
+    },
+    "govId": {
+      "en": "Valid government photo ID",
+      "fr": "Pièce d'identité valide",
+      "ht": "Kat idantite valab",
+      "es": "Identificación vigente"
+    },
+    "address": {
+      "en": "Proof of address (bill from last 3 months)",
+      "fr": "Justificatif de domicile (moins de 3 mois)",
+      "ht": "Prèv adrès (bòdwo 3 dènye mwa)",
+      "es": "Comprobante de domicilio (últimos 3 meses)"
+    },
+    "bizReg": {
+      "en": "Business registration or licence",
+      "fr": "Enregistrement ou licence",
+      "ht": "Anrejistreman oswa lisans",
+      "es": "Registro o licencia del negocio"
+    },
+    "plan": {
+      "en": "Recovery plan with 12-month cash flow",
+      "fr": "Plan de relance et trésorerie sur 12 mois",
+      "ht": "Plan ak lajan k ap antre/sòti sou 12 mwa",
+      "es": "Plan con flujo de caja a 12 meses"
+    },
+    "bankStmt": {
+      "en": "Bank or credit union statements (6 months)",
+      "fr": "Relevés bancaires (6 mois)",
+      "ht": "Relve bank (6 mwa)",
+      "es": "Estados de cuenta (6 meses)"
+    },
+    "lossList": {
+      "en": "List of losses with receipts or quotes",
+      "fr": "Liste des pertes avec reçus ou devis",
+      "ht": "Lis pèt ak resi oswa devi",
+      "es": "Lista de pérdidas con recibos o cotizaciones"
+    },
+    "tcc": {
+      "en": "Tax Compliance Certificate",
+      "fr": "Certificat de conformité fiscale",
+      "ht": "Sètifika konfòmite taks",
+      "es": "Certificado de cumplimiento tributario"
+    },
+    "photos": {
+      "en": "Photos or video of damage",
+      "fr": "Photos ou vidéo des dégâts",
+      "ht": "Foto oswa videyo domaj",
+      "es": "Fotos o video de los daños"
+    },
+    "quotes": {
+      "en": "Quotes for repairs or new equipment",
+      "fr": "Devis de réparation ou d'équipement",
+      "ht": "Devi pou reparasyon oswa ekipman",
+      "es": "Cotizaciones de reparación o equipo"
+    },
+    "loanStmt": {
+      "en": "Current loan statement",
+      "fr": "Relevé du prêt actuel",
+      "ht": "Relve prè aktyèl la",
+      "es": "Estado del préstamo actual"
+    },
+    "attest": {
+      "en": "Form signed by a JP, MP or church leader",
+      "fr": "Formulaire signé par un JP, député ou pasteur",
+      "ht": "Fòm siyen pa JP, depite oswa pastè",
+      "es": "Formulario firmado por JP, diputado o líder religioso"
+    },
+    "memberProof": {
+      "en": "Proof of association membership",
+      "fr": "Preuve d'adhésion",
+      "ht": "Prèv manm",
+      "es": "Prueba de membresía"
+    }
+  },
+  "products": [
+    {
+      "id": "m5reboot",
+      "kind": "loan",
+      "name": "DBJ M5 Recovery: Reboot (R2)",
+      "provider": "Development Bank of Jamaica, through your bank or microfinance lender",
+      "max": 50000000,
+      "rate": 8,
+      "maxYears": 10,
+      "summary": {
+        "en": "Working capital to reopen: stock, wages and bills. DBJ backs up to 80–90% of the collateral so the bank can say yes.",
+        "fr": "Fonds de roulement pour rouvrir : stock, salaires, factures. La DBJ garantit 80–90 % des sûretés.",
+        "ht": "Lajan pou louvri ankò: stòk, salè, bòdwo. DBJ garanti 80–90% kolateral la.",
+        "es": "Capital de trabajo para reabrir: inventario, sueldos, cuentas. DBJ respalda 80–90 % de la garantía."
+      },
+      "howToApply": {
+        "en": "Go to a DBJ partner lender (for example JN Bank, JMMB or Sagicor, or a microfinance lender) and ask for the DBJ M5 Business Recovery Programme. Bring this file and your documents.",
+        "fr": "Allez chez un prêteur partenaire de la DBJ (JN Bank, JMMB, Sagicor ou microfinance) et demandez le programme M5. Apportez ce dossier.",
+        "ht": "Ale nan yon bank patnè DBJ (JN Bank, JMMB, Sagicor oswa mikwofinans) epi mande pwogram M5 la. Pote dosye sa a.",
+        "es": "Ve a un prestamista socio de DBJ (JN Bank, JMMB, Sagicor o una microfinanciera) y pide el programa M5. Lleva este expediente."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "age",
+          "op": "gte",
+          "v": 18,
+          "m": "r_adult",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "purpose",
+          "op": "has",
+          "v": "restart",
+          "m": "r_restart",
+          "sev": "hard"
+        },
+        {
+          "f": "planOk",
+          "op": "true",
+          "m": "r_plan",
+          "sev": "fix"
+        },
+        {
+          "f": "bankOk",
+          "op": "true",
+          "m": "r_bank",
+          "sev": "fix"
+        },
+        {
+          "f": "affordOk",
+          "op": "true",
+          "m": "r_afford",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "address",
+        "bizReg",
+        "plan",
+        "bankStmt",
+        "lossList",
+        "tcc"
+      ],
+      "sources": [
+        {
+          "title": "OPM: M5 launch",
+          "url": "https://opm.gov.jm/dbj-launches-j10-billion-m5-business-recovery-programme-to-support-enterprises-affected-by-hurricane-melissa/"
+        },
+        {
+          "title": "JN Bank: M5 terms",
+          "url": "https://www.jnbank.com/jn-among-afis-partnering-with-the-dbj-to-hasten-msme-recovery-from-melissa/"
+        }
+      ]
+    },
+    {
+      "id": "m5rebuild",
+      "kind": "loan",
+      "name": "DBJ M5 Recovery: Rebuild (R3)",
+      "provider": "Development Bank of Jamaica, through your bank or microfinance lender",
+      "max": 50000000,
+      "rate": 8,
+      "maxYears": 10,
+      "summary": {
+        "en": "Longer loan to repair your building or replace equipment like ovens, with DBJ collateral support.",
+        "fr": "Prêt long pour réparer ou remplacer l'équipement, avec garantie DBJ.",
+        "ht": "Prè long pou repare bilding oswa ranplase ekipman tankou fou.",
+        "es": "Préstamo largo para reparar el local o reemplazar equipo como hornos."
+      },
+      "howToApply": {
+        "en": "Go to a DBJ partner lender (for example JN Bank, JMMB or Sagicor, or a microfinance lender) and ask for the DBJ M5 Business Recovery Programme. Bring this file and your documents.",
+        "fr": "Allez chez un prêteur partenaire de la DBJ (JN Bank, JMMB, Sagicor ou microfinance) et demandez le programme M5. Apportez ce dossier.",
+        "ht": "Ale nan yon bank patnè DBJ (JN Bank, JMMB, Sagicor oswa mikwofinans) epi mande pwogram M5 la. Pote dosye sa a.",
+        "es": "Ve a un prestamista socio de DBJ (JN Bank, JMMB, Sagicor o una microfinanciera) y pide el programa M5. Lleva este expediente."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "age",
+          "op": "gte",
+          "v": 18,
+          "m": "r_adult",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "purpose",
+          "op": "has",
+          "v": "rebuild",
+          "m": "r_rebuild",
+          "sev": "hard"
+        },
+        {
+          "f": "assetDamage",
+          "op": "true",
+          "m": "r_asset",
+          "sev": "hard"
+        },
+        {
+          "f": "photos",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_photos",
+          "sev": "fix"
+        },
+        {
+          "f": "planOk",
+          "op": "true",
+          "m": "r_plan",
+          "sev": "fix"
+        },
+        {
+          "f": "bankOk",
+          "op": "true",
+          "m": "r_bank",
+          "sev": "fix"
+        },
+        {
+          "f": "affordOk",
+          "op": "true",
+          "m": "r_afford",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "address",
+        "bizReg",
+        "plan",
+        "bankStmt",
+        "lossList",
+        "photos",
+        "quotes",
+        "tcc"
+      ],
+      "sources": [
+        {
+          "title": "OPM: M5 launch",
+          "url": "https://opm.gov.jm/dbj-launches-j10-billion-m5-business-recovery-programme-to-support-enterprises-affected-by-hurricane-melissa/"
+        },
+        {
+          "title": "JN Bank: M5 terms",
+          "url": "https://www.jnbank.com/jn-among-afis-partnering-with-the-dbj-to-hasten-msme-recovery-from-melissa/"
+        }
+      ]
+    },
+    {
+      "id": "m5refi",
+      "kind": "loan",
+      "name": "DBJ M5 Recovery: Refinance (R1)",
+      "provider": "Development Bank of Jamaica, through your current lender",
+      "max": 50000000,
+      "rate": 8,
+      "maxYears": 10,
+      "summary": {
+        "en": "Restructure an existing loan so payments fit your recovery.",
+        "fr": "Restructurer un prêt existant pour alléger les paiements.",
+        "ht": "Restriktire yon prè pou peman yo pi fasil.",
+        "es": "Reestructura un préstamo para que las cuotas sean manejables."
+      },
+      "howToApply": {
+        "en": "Speak to the lender that holds your current loan and ask to refinance under DBJ M5.",
+        "fr": "Parlez au prêteur de votre prêt actuel pour refinancer via M5.",
+        "ht": "Pale ak bank ki gen prè ou a pou refinanse ak M5.",
+        "es": "Habla con el prestamista de tu préstamo actual para refinanciar con M5."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "loans",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_loans",
+          "sev": "hard"
+        },
+        {
+          "f": "purpose",
+          "op": "has",
+          "v": "refinance",
+          "m": "r_refi",
+          "sev": "hard"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "address",
+        "loanStmt",
+        "bankStmt",
+        "plan"
+      ],
+      "sources": [
+        {
+          "title": "OPM: M5 launch",
+          "url": "https://opm.gov.jm/dbj-launches-j10-billion-m5-business-recovery-programme-to-support-enterprises-affected-by-hurricane-melissa/"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "kind": "grant",
+      "name": "MIIC Tools of Trade Grant",
+      "provider": "Ministry of Industry, Investment and Commerce",
+      "max": 100000,
+      "summary": {
+        "en": "Replaces lost tools, equipment or stock. Paid as approved purchases at hardware and retail stores, not cash. Unregistered businesses can apply.",
+        "fr": "Remplace outils, équipement ou stock perdus. Versé en achats approuvés, pas en espèces. Ouvert aux non-enregistrés.",
+        "ht": "Ranplase zouti, ekipman oswa stòk. Se acha apwouve, pa lajan kach. Biznis pa anrejistre ka aplike.",
+        "es": "Repone herramientas, equipo o inventario. Se paga como compras aprobadas, no en efectivo. Abierto a no registrados."
+      },
+      "howToApply": {
+        "en": "Apply online at payout.gov.jm, at a RADA office, at JBDC in Savanna-la-Mar or Manchester, or at a Ministry application drive. Help line: 658-207-6791 or 658-207-1676.",
+        "fr": "En ligne sur payout.gov.jm, dans un bureau RADA, à la JBDC (Savanna-la-Mar ou Manchester). Tél. 658-207-6791 ou 658-207-1676.",
+        "ht": "Sou payout.gov.jm, nan biwo RADA, nan JBDC (Savanna-la-Mar oswa Manchester). Tel 658-207-6791 oswa 658-207-1676.",
+        "es": "En línea en payout.gov.jm, en una oficina RADA o en JBDC (Savanna-la-Mar o Manchester). Tel. 658-207-6791 o 658-207-1676."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "age",
+          "op": "gte",
+          "v": 18,
+          "m": "r_adult",
+          "sev": "hard"
+        },
+        {
+          "f": "selfEmp",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_self",
+          "sev": "hard"
+        },
+        {
+          "f": "toolsLoss",
+          "op": "true",
+          "m": "r_tools",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "attest",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_attest",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "photos",
+        "attest"
+      ],
+      "sources": [
+        {
+          "title": "JIS: grant launch",
+          "url": "https://jis.gov.jm/restoration-grant-programme-launched-to-assist-msmes-affected-by-hurricane-melissa/"
+        },
+        {
+          "title": "Gleaner: grant rules",
+          "url": "https://jamaica-gleaner.com/article/news/20261030/commerce-ministry-receives-2000-applications-small-business-restoration-grant"
+        }
+      ]
+    },
+    {
+      "id": "fasst",
+      "kind": "grant",
+      "name": "MIIC FASST-BIZ Grant",
+      "provider": "Ministry of Industry, Investment and Commerce",
+      "max": 350000,
+      "summary": {
+        "en": "For registered micro and small businesses to restore premises, tools and equipment.",
+        "fr": "Pour micro et petites entreprises enregistrées : locaux, outils, équipement.",
+        "ht": "Pou ti biznis anrejistre: lokal, zouti, ekipman.",
+        "es": "Para micro y pequeñas empresas registradas: local, herramientas, equipo."
+      },
+      "howToApply": {
+        "en": "Apply online at payout.gov.jm, at a RADA office, at JBDC in Savanna-la-Mar or Manchester, or at a Ministry application drive. Help line: 658-207-6791 or 658-207-1676.",
+        "fr": "En ligne sur payout.gov.jm, dans un bureau RADA, à la JBDC (Savanna-la-Mar ou Manchester). Tél. 658-207-6791 ou 658-207-1676.",
+        "ht": "Sou payout.gov.jm, nan biwo RADA, nan JBDC (Savanna-la-Mar oswa Manchester). Tel 658-207-6791 oswa 658-207-1676.",
+        "es": "En línea en payout.gov.jm, en una oficina RADA o en JBDC (Savanna-la-Mar o Manchester). Tel. 658-207-6791 o 658-207-1676."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "trnOk",
+          "op": "true",
+          "m": "r_trn",
+          "sev": "hard"
+        },
+        {
+          "f": "small",
+          "op": "true",
+          "m": "r_small",
+          "sev": "hard"
+        },
+        {
+          "f": "assetDamage",
+          "op": "true",
+          "m": "r_asset",
+          "sev": "hard"
+        },
+        {
+          "f": "registered",
+          "op": "true",
+          "m": "r_reg",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "trnCard",
+        "govId",
+        "bizReg",
+        "photos",
+        "lossList"
+      ],
+      "sources": [
+        {
+          "title": "JIS: grant launch",
+          "url": "https://jis.gov.jm/restoration-grant-programme-launched-to-assist-msmes-affected-by-hurricane-melissa/"
+        },
+        {
+          "title": "Gleaner: grant rules",
+          "url": "https://jamaica-gleaner.com/article/news/20261030/commerce-ministry-receives-2000-applications-small-business-restoration-grant"
+        }
+      ]
+    },
+    {
+      "id": "psoj",
+      "kind": "grant",
+      "name": "Private Sector MSME Resilience Grant",
+      "provider": "PSOJ, JMEA and Jamaica Chamber of Commerce",
+      "max": 500000,
+      "confirmOpen": true,
+      "summary": {
+        "en": "Private sector grant for members of business associations.",
+        "fr": "Subvention privée pour membres d'associations.",
+        "ht": "Sibvansyon prive pou manm asosyasyon.",
+        "es": "Subvención privada para miembros de asociaciones."
+      },
+      "howToApply": {
+        "en": "Apply through your association (PSOJ, JMEA, JCC, MSME Alliance or SBAJ).",
+        "fr": "Postulez via votre association.",
+        "ht": "Aplike atravè asosyasyon ou.",
+        "es": "Solicita a través de tu asociación."
+      },
+      "rules": [
+        {
+          "f": "hurricane",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_hurr",
+          "sev": "hard"
+        },
+        {
+          "f": "member",
+          "op": "true",
+          "m": "r_member",
+          "sev": "fix"
+        },
+        {
+          "f": "photos",
+          "op": "eq",
+          "v": "yes",
+          "m": "r_photos",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "photos",
+        "lossList",
+        "bizReg",
+        "memberProof"
+      ],
+      "sources": [
+        {
+          "title": "PSOJ: programme launch",
+          "url": "https://www.psoj.org/?p=11321"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "kind": "support",
+      "name": "DBJ / JBDC GEMINI capacity-building grant",
+      "provider": "Development Bank of Jamaica with JBDC",
+      "max": 0,
+      "confirmOpen": true,
+      "summary": {
+        "en": "Free coaching and technical help to make the business stronger. Being relaunched.",
+        "fr": "Accompagnement et aide technique gratuits. En cours de relance.",
+        "ht": "Antrènman ak èd teknik gratis. Y ap relanse l.",
+        "es": "Asesoría y ayuda técnica gratis. En relanzamiento."
+      },
+      "howToApply": {
+        "en": "Ask at a JBDC Small Business Development Centre.",
+        "fr": "Renseignez-vous dans un centre JBDC.",
+        "ht": "Mande nan yon sant JBDC.",
+        "es": "Pregunta en un centro JBDC."
+      },
+      "rules": [
+        {
+          "f": "age",
+          "op": "gte",
+          "v": 18,
+          "m": "r_adult",
+          "sev": "hard"
+        },
+        {
+          "f": "registered",
+          "op": "true",
+          "m": "r_reg",
+          "sev": "fix"
+        }
+      ],
+      "documents": [
+        "bizReg",
+        "plan"
+      ],
+      "sources": [
+        {
+          "title": "MIIC: GEMINI",
+          "url": "https://www.miic.gov.jm/capacity-building-support-now-available-msmes-under-gemini-programme/"
+        }
+      ]
+    }
+  ],
+  "nextSteps": [
+    {
+      "en": "Get your documents together using the checklist.",
+      "fr": "Réunissez vos documents avec la liste.",
+      "ht": "Rasanble dokiman ou yo ak lis la.",
+      "es": "Reúne tus documentos con la lista."
+    },
+    {
+      "en": "Apply for the grants first: they do not need repaying.",
+      "fr": "Demandez d'abord les subventions : rien à rembourser.",
+      "ht": "Aplike pou sibvansyon yo anvan: ou pa bezwen remèt yo.",
+      "es": "Solicita primero las subvenciones: no se devuelven."
+    },
+    {
+      "en": "Visit JBDC (Savanna-la-Mar or Manchester) for free help with your recovery plan.",
+      "fr": "Allez à la JBDC pour une aide gratuite sur votre plan.",
+      "ht": "Ale JBDC pou èd gratis ak plan ou.",
+      "es": "Visita JBDC para ayuda gratis con tu plan."
+    },
+    {
+      "en": "Take this file to a partner bank or microfinance lender for the M5 loan.",
+      "fr": "Apportez ce dossier à une banque partenaire pour le prêt M5.",
+      "ht": "Pote dosye sa a bay yon bank patnè pou prè M5 la.",
+      "es": "Lleva este expediente a un banco socio para el préstamo M5."
+    }
+  ],
+  "example": {
+    "hurricane": "yes",
+    "parish": "St. Elizabeth",
+    "trade": "bakery",
+    "selfEmp": "yes",
+    "name": "Joy Campbell",
+    "dob": "1979-04-12",
+    "trn": "123456789",
+    "idType": "voter",
+    "idNo": "0123456",
+    "idExp": "2030-06-30",
+    "address": "14 High Street, Black River",
+    "phone": "8765550123",
+    "pep": "no",
+    "funds": "business",
+    "bizName": "Joy's Hard Dough Bakery",
+    "reg": [
+      "muni"
+    ],
+    "years": "11",
+    "staff": "4",
+    "turnover": "6800000",
+    "permit": "yes",
+    "tcc": "no",
+    "member": [
+      "none"
+    ],
+    "bank": "JN Bank",
+    "damage": [
+      "premises",
+      "equipment",
+      "stock"
+    ],
+    "loss": "2400000",
+    "photos": "yes",
+    "loans": "no",
+    "purpose": [
+      "restart",
+      "rebuild"
+    ],
+    "amount": "1800000",
+    "monthly": "45000",
+    "attest": "yes",
+    "plan": "Fix the roof, replace the deck oven, restock flour and sugar, and restart wholesale to three shops in Black River and Santa Cruz within 8 weeks."
+  }
+}
