@@ -124,6 +124,10 @@ body.isLender #lender{display:block}
 .bankTop{background:#16384a;color:#fff;padding:18px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 .bankTop p{margin:2px 0 0;opacity:.85;font-size:14px}
 .bankTop a{color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:700}
+.chk2{padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}
+.chk2 #chkOut{flex-basis:100%}
+.chkL{margin:6px 0;padding-inline-start:18px}
+.chkL .pass b{color:var(--ok)}.chkL .fail b{color:var(--no)}
 .bankWarn{background:color-mix(in srgb,var(--warn) 18%,var(--bg));padding:10px max(5vw,16px);margin:0;font-weight:700}
 .bankMain{max-width:1240px;margin:0 auto;padding:20px max(5vw,16px) 40px;display:grid;gap:22px}
 @media(min-width:960px){.bankMain{grid-template-columns:380px minmax(0,1fr)}}
@@ -529,7 +533,7 @@ async function submitApp(){
     events:[{at:now.toISOString(),status:"received",by:s.lenderName+" (automatic reply)",note:"Application received. Reference "+ref+"."}],
     application:appJSON()};
   try{await dbNS.doc("applications/"+ref).set(doc);myRef=ref;myApp=doc;S.submitted=ref;save();watchMine();$("subBox").innerHTML=`<div id="tracker">${trackerHTML()}</div>`;wireTracker()}
-  catch(e){btn.disabled=false;$("subMsg").textContent=e&&e.code==="invalid_argument"?"You can't submit on this page. Ask its owner for Contributor access.":"Could not send. Check your signal and try again."}
+  catch(e){btn.disabled=false;$("subMsg").textContent=e&&e.code==="invalid_argument"?"You can't submit on this page. Ask its owner for Contributor access.":"Could not send. "+errText(e)}
 }
 function trackerHTML(){
   const a=myApp;if(!a)return `<p class="note">Loading application ${esc(myRef)}…</p>`;
@@ -561,12 +565,12 @@ function watchInbox(){
     const fresh=inboxReady?q.docChanges().filter(c=>c.type==="added"):[];
     inbox=q.docs.map(d=>d.data());if(!q.metadata.fromCache){inboxReady=true;clearTimeout(timer)}
     if(location.hash==="#lender"){drawInbox();drawDetail();if(fresh.length)toast("New application received: "+fresh[0].doc.data().ref)}
-  },()=>{clearTimeout(timer);const l=$("inboxList");if(l)l.textContent="The inbox stopped updating. Reload the page."});
+  },e=>{clearTimeout(timer);const l=$("inboxList");if(l&&!inboxReady)l.textContent="The inbox can't be read. "+errText(e)+" Press Check the connection above for details.";else toast("Inbox update failed: "+errText(e))});
 }
 function toast(m){const d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}
 function renderLender(){
   const s=SUB();
-  $("lender").innerHTML=`<div class="bankTop"><div><h1 style="font-size:clamp(22px,3vw,30px)">${esc(s.lenderName||"Demo lender")}</h1><p>Loan department · applications inbox</p></div><a href="#">Back to the applicant app</a></div><p class="bankWarn">${esc(tx(s.disclaimer))}</p>`+
+  $("lender").innerHTML=`<div class="bankTop"><div><h1 style="font-size:clamp(22px,3vw,30px)">${esc(s.lenderName||"Demo lender")}</h1><p>Loan department · applications inbox</p></div><a href="#">Back to the applicant app</a></div><p class="bankWarn">${esc(tx(s.disclaimer))}</p><div class="chk2"><span id="inboxSrc">${esc(inboxSource())}</span>${dbNS&&dbNS.check?`<button class="btn ghost" type="button" id="chkBtn">Check the connection</button>`:""}<div id="chkOut" role="status"></div></div>`+
    (dbNS?`<div class="bankMain"><section><div class="kpis" id="kpis"></div><div id="inboxList">Loading applications…</div></section><section id="detail"></section></div>`:`<div class="bankMain"><p>The loan department inbox needs a shared inbox, which this copy does not have. On this copy, applications arrive by email at ${esc(s.lenderEmail||"")}.</p></div>`);
   if(dbNS){watchInbox();drawInbox();drawDetail()}
 }
@@ -634,9 +638,10 @@ async function officerAct(k){
   upd.eta=eta;upd.events=[...(a.events||[]),{at:now.toISOString(),status:k,by:"Loan officer, "+(SUB().lenderName||"lender"),note:note?msg+" "+note:msg}];
   document.querySelectorAll("[data-act]").forEach(b=>b.disabled=true);
   try{await dbNS.doc("applications/"+a.ref).update(upd)}
-  catch(e){$("actMsg").textContent="Could not save. Try again.";document.querySelectorAll("[data-act]").forEach(b=>b.disabled=false)}
+  catch(e){$("actMsg").textContent="Could not save. "+errText(e);document.querySelectorAll("[data-act]").forEach(b=>b.disabled=false)}
 }
 $("lender").addEventListener("click",e=>{
+  if(e.target.closest("#chkBtn")){runCheck();return}
   const s=e.target.closest("[data-sel]");if(s){selRef=s.dataset.sel;drawInbox();drawDetail();$("detail").scrollIntoView?.({block:"start"});return}
   const a=e.target.closest("[data-act]");if(a)officerAct(a.dataset.act);
 });
@@ -644,19 +649,57 @@ function route(){const lender=location.hash==="#lender";document.body.classList.
 addEventListener("hashchange",route);
 
 
+
+/* ---------- plain-language errors + connection check ---------- */
+function errText(e){
+  if(!e)return "Unknown error.";
+  if(e instanceof TypeError||e.code==="network")return "Can't reach the inbox. Check the internet connection; if it works, the Supabase project may be paused (open it in the Supabase dashboard to wake it).";
+  let d={};try{d=JSON.parse(e.message||"{}")}catch(x){d={message:e.message}}
+  const m=(d.message||"")+" "+(d.hint||"")+" "+(d.code||""),st=String(e.code||"");
+  if(/does not exist|Could not find the table|PGRST205|42P01/i.test(m))return "The applications table doesn't exist yet. Run the setup SQL in Supabase.";
+  if(/permission denied|row-level security|42501/i.test(m)||st==="http_403")return "Supabase refused permission. Run the fix SQL (grants and policies) in Supabase.";
+  if(/api key|apikey|JWT/i.test(m)||st==="http_401")return "Supabase rejected the key. Check that the publishable key in the rules pack is right.";
+  if(st==="not_found")return "That application is no longer in the inbox.";
+  return (d.message||e.message||st||"Unknown error.").slice(0,200);
+}
+function inboxSource(){
+  const b=SUB().backend;
+  if(dbNS&&dbNS.check)return "Inbox: Supabase demo ("+String(b.url).replace(/^https:\/\//,"").split(".")[0]+"). Applications sent from the public GitHub site arrive here.";
+  if(dbNS)return "Inbox: Claude-hosted demo database. Only applications sent from this Claude-hosted copy arrive here, not ones from the public GitHub site.";
+  return "";
+}
+async function runCheck(){
+  const out=$("chkOut"),b=$("chkBtn");if(!out||!dbNS||!dbNS.check)return;b.disabled=true;out.innerHTML="<p>Checking…</p>";
+  const rows=await dbNS.check();
+  out.innerHTML=`<ul class="chkL">${rows.map(r=>`<li class="${r.ok?"pass":"fail"}"><b>${r.ok?"OK":"Problem"}: ${esc(r.step)}</b>${r.ok?"":`<br>${esc(r.fix)}`}</li>`).join("")}</ul>`+(rows.every(r=>r.ok)?`<p>All checks passed. If something still looks wrong, tell Claude exactly which step misbehaves.</p>`:`<p>Send these results to Claude.</p>`);
+  b.disabled=false;
+}
+
 /* ---------- SUPABASE INBOX (public GitHub site) ----------
    Same small interface as the Claude-hosted database: doc(path).set/update/onSnapshot and
    collection(name).orderBy().limit().onSnapshot. Uses plain REST calls and polling, no library. */
 function makeSupabase(cfg){
   const base=cfg.url.replace(/\/$/,"")+"/rest/v1/"+(cfg.table||"applications"),every=(cfg.pollSeconds||5)*1000,pollers=new Set();
   const call=async(q,opt={})=>{const r=await fetch(base+q,{...opt,headers:{apikey:cfg.publishableKey,"Content-Type":"application/json",...(opt.headers||{})}});
-    if(!r.ok){let m="";try{m=await r.text()}catch(e){}throw {code:"http_"+r.status,message:m}}return r.status===204||r.status===201?null:r.json()};
+    if(!r.ok){let m="";try{m=await r.text()}catch(e){}console.warn("[RiseAgain] Supabase",r.status,m);throw {code:"http_"+r.status,message:m}}return r.status===204||r.status===201?null:r.json()};
   const kick=()=>pollers.forEach(f=>f());
   const poll=(run,err)=>{let busy=false;const f=async()=>{if(busy||document.hidden)return;busy=true;try{await run()}catch(e){err&&err(e)}busy=false};pollers.add(f);f();const id=setInterval(f,every);
     const vis=()=>{if(!document.hidden)f()};document.addEventListener("visibilitychange",vis);return()=>{clearInterval(id);pollers.delete(f);document.removeEventListener("visibilitychange",vis)}};
   const refOf=path=>path.split("/").pop();
   const getDoc=async ref=>{const rows=await call("?ref=eq."+encodeURIComponent(ref)+"&select=doc");return rows&&rows[0]?rows[0].doc:null};
+  async function check(){
+    const out=[],ref="TEST-"+Date.now().toString(36).toUpperCase(),now=new Date().toISOString();
+    const step=async(name,fn)=>{try{await fn();out.push({step:name,ok:true})}catch(e){out.push({step:name,ok:false,fix:errText(e)});throw e}};
+    try{
+      await step("Reach Supabase and read the applications table",()=>call("?select=ref&limit=1"));
+      await step("Save a new application (test row)",()=>call("",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({ref,received_at:now,status:"test",doc:{ref,status:"test",receivedAt:now,test:true}})}));
+      await step("Read it back",async()=>{const r=await call("?ref=eq."+ref+"&select=doc");if(!r||!r.length)throw {code:"http_403",message:JSON.stringify({message:"Saved row can't be read back: row-level security blocks reading."})}});
+      await step("Update its status (what the loan officer's buttons do)",async()=>{await call("?ref=eq."+ref,{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify({updated_at:new Date().toISOString(),doc:{ref,status:"test",receivedAt:now,test:true,checked:true}})}).then(r=>{if(Array.isArray(r)&&!r.length)throw {code:"http_403",message:JSON.stringify({message:"Update changed nothing: row-level security blocks updates."})}})});
+    }catch(e){}
+    return out;
+  }
   return {
+    check,
     doc(path){const ref=refOf(path);return{
       async set(d){await call("",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({ref,received_at:d.receivedAt||new Date().toISOString(),status:d.status||"received",doc:d})});kick()},
       async update(u){const cur=await getDoc(ref);if(!cur)throw {code:"not_found"};const next={...cur,...u};
@@ -664,7 +707,7 @@ function makeSupabase(cfg){
       onSnapshot(cb,err){let last=null;return poll(async()=>{const d=await getDoc(ref);const j=JSON.stringify(d);if(j!==last){last=j;cb({exists:!!d,data:()=>d})}},err)}
     }},
     collection(){let lim=200;const q={orderBy:()=>q,limit:n=>{lim=n;return q},onSnapshot(cb,err){let last=null,seen=null;return poll(async()=>{
-      const rows=await call("?select=doc&order=received_at.desc&limit="+lim);const j=JSON.stringify(rows);if(j===last)return;last=j;
+      const rows=await call("?select=doc&status=neq.test&order=received_at.desc&limit="+lim);const j=JSON.stringify(rows);if(j===last)return;last=j;
       const docs=rows.map(r=>r.doc).filter(Boolean),added=seen?docs.filter(d=>!seen.has(d.ref)):[];seen=new Set(docs.map(d=>d.ref));
       cb({docs:docs.map(d=>({data:()=>d})),docChanges:()=>added.map(d=>({type:"added",doc:{data:()=>d}})),metadata:{fromCache:false}})},err)}};return q}
   };

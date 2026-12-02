@@ -38,6 +38,23 @@ create policy "demo read"   on public.applications for select to anon using (tru
 create policy "demo update" on public.applications for update to anon using (true) with check (octet_length(doc::text) < 200000);
 ```
 
+## Fix SQL (if the connection check reports a permission problem)
+Some projects don't give the public role access to new tables automatically. This is safe to run more than once:
+```sql
+grant usage on schema public to anon;
+grant select, insert, update on public.applications to anon;
+alter table public.applications enable row level security;
+drop policy if exists "demo submit" on public.applications;
+drop policy if exists "demo read"   on public.applications;
+drop policy if exists "demo update" on public.applications;
+create policy "demo submit" on public.applications for insert to anon with check (octet_length(doc::text) < 200000);
+create policy "demo read"   on public.applications for select to anon using (true);
+create policy "demo update" on public.applications for update to anon using (true) with check (octet_length(doc::text) < 200000);
+```
+
+## Connection check
+The loan department page (`#lender`) has a **Check the connection** button. It runs four steps against the table (read, save a test row, read it back, update it) and gives a plain-language fix for any step that fails. Test rows have status `test` and are hidden from the inbox.
+
 ## Before real use
 These open policies suit a demo only. A real lender needs:
 - Loan-officer logins (Supabase Auth), with read and update limited to signed-in officers.
