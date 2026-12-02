@@ -2,7 +2,7 @@
   "schema": "caribbean-recovery-rules/0.2",
   "id": "template",
   "country": "XX",
-  "countryName": "Template (your country)",
+  "countryName": "Caribbean template",
   "status": "template",
   "verified": "",
   "currency": "$",
@@ -37,11 +37,7 @@
     "ht": "Rejyon",
     "es": "Región"
   },
-  "regions": [
-    "Region 1",
-    "Region 2",
-    "Region 3"
-  ],
+  "regions": [],
   "idTypes": [
     {
       "id": "voter",

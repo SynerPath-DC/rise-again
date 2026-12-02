@@ -995,6 +995,7 @@
     }
   ],
   "example": {
+    "location": "JM",
     "prefLang": "en",
     "hurricane": "yes",
     "parish": "St. Elizabeth",

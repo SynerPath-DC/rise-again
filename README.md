@@ -14,10 +14,13 @@ A phone-first helper that walks a small business owner through a disaster-recove
 ## Run it
 Open `index.html` in any browser. There is no build step and no server.
 
+## Where it works
+The first question asks where the applicant is located, and lists all 31 Caribbean countries and territories (`region.json`). Jamaica is the prototype, with live programmes. Anywhere else, the applicant can still prepare a full application file, and a banner says that country's programmes are not loaded yet. Once a country has a live pack, its people get full matching automatically.
+
 ## Add your country
 1. Copy `packs/template.json` and fill in your products, rules, documents, ID formats, regions and lenders.
 2. On the last step of the app, open **Rules in use**, paste your pack and press **Load these rules**.
-3. To ship it, replace the JSON inside `<script id="pack-template">` in `index.html`, or add another `<script type="application/json">` pack.
+3. To ship it, add your pack to `index.html` as another `<script type="application/json">` block. Set `"status": "live"` and `"country"` to your ISO code from `region.json`.
 
 ### Rule format
 `{ "f": fact, "op": "eq|gte|lte|true|has", "v": value, "m": messageKey, "sev": "hard|fix" }`
