@@ -31,6 +31,8 @@ create table public.applications (
   status      text not null default 'received',
   doc         jsonb not null
 );
+grant usage on schema public to anon;
+grant select, insert, update on public.applications to anon;  -- newer projects need this explicitly
 alter table public.applications enable row level security;
 -- DEMO ONLY: open to anyone with the page. Use example data only.
 create policy "demo submit" on public.applications for insert to anon with check (octet_length(doc::text) < 200000);
