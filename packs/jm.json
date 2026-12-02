@@ -1129,6 +1129,14 @@
       "2027-02-10",
       "2027-03-26",
       "2027-03-29"
-    ]
+    ],
+    "backend": {
+      "type": "supabase",
+      "url": "https://fjvkxupalipumbjppjuj.supabase.co",
+      "publishableKey": "sb_publishable_Dx4kCC8tuGif1zMCK8pyBQ_Z9jcyXxr",
+      "table": "applications",
+      "pollSeconds": 5,
+      "note": "Demo inbox. Used where the Claude-hosted shared database is not available (for example GitHub Pages)."
+    }
   }
 }

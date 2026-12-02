@@ -45,3 +45,6 @@ Loans use standard terms (`standardTerms` in the pack): 8% a year over 6 years, 
 
 ## Not financial advice
 The app estimates eligibility from published rules. The lender or grant programme makes the final decision.
+
+## Live demo inbox
+On the public site, submitted applications go to a demo Supabase inbox. See `docs/supabase-demo.md`. The loan department demo is at `index.html#lender`. Use example data only: the demo inbox is open to anyone with the link.

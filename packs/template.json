@@ -327,6 +327,14 @@
       "disbursementBusinessDaysAfterApproval": 7
     },
     "slaBasis": "Demo assumptions for a typical partner-lender SME loan desk. Replace with the lender's published service standards.",
-    "holidays": []
+    "holidays": [],
+    "backend": {
+      "type": "supabase",
+      "url": "https://fjvkxupalipumbjppjuj.supabase.co",
+      "publishableKey": "sb_publishable_Dx4kCC8tuGif1zMCK8pyBQ_Z9jcyXxr",
+      "table": "applications",
+      "pollSeconds": 5,
+      "note": "Demo inbox. Used where the Claude-hosted shared database is not available (for example GitHub Pages)."
+    }
   }
 }
